@@ -506,5 +506,12 @@ footer a:hover, footer a:focus-visible { color: var(--bone); } footer a:active {
   frame()
 })()
 </script>
+<script>
+// Download buttons get the newest installer with its version in the name (Veil-Setup-1.4.2.exe); the fixed link is the fallback.
+fetch('https://api.github.com/repos/NdireS/veil-releases/releases/latest').then((r) => r.json()).then((rel) => {
+  const exe = (rel.assets || []).find((a) => /^Veil-Setup-[\d.]+\.exe$/.test(a.name));
+  if (exe) document.querySelectorAll('a[href$="/latest/download/Veil-Setup.exe"]').forEach((a) => { a.href = exe.browser_download_url; });
+}).catch(() => {});
+</script>
 </body>
 </html>
