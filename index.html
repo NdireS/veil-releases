@@ -116,15 +116,15 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 90; pointer-event
               radial-gradient(120% 90% at 0% 60%, rgba(24,12,80,.88), transparent 62%),
               linear-gradient(rgba(122,84,255,.10), rgba(122,84,255,.10)); background-blend-mode: normal, normal, multiply; }
 .hero-in { display: grid; gap: var(--s4); padding-block: 44svh var(--s5); align-items: end; }
-.hero .veil-ui { display: none; }
+.hero .app-ui { display: none; }
 .hero-copy { display: grid; gap: var(--s3); max-width: 44rem; }
 .hero-copy h1 em { font-style: normal; color: var(--volt); }
 .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
 .fine { font-size: .85rem; color: var(--muted); }
-@media (min-width: 1000px) { .hero-in { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); padding-block: 7rem var(--s6); } .hero .veil-ui { display: grid; } }
+@media (min-width: 1000px) { .hero-in { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); padding-block: 7rem var(--s6); } .hero .app-ui { display: grid; } }
 
 /* the TalkNod overlay, drawn in HTML */
-.veil-ui { display: grid; gap: .6rem; justify-items: center; width: 100%; max-width: 27rem; margin-inline: auto; font-size: .82rem; line-height: 1.45; }
+.app-ui { display: grid; gap: .6rem; justify-items: center; width: 100%; max-width: 27rem; margin-inline: auto; font-size: .82rem; line-height: 1.45; }
 .pill { display: inline-flex; align-items: center; gap: .85em; padding: .55em 1.1em; border-radius: var(--r-pill); white-space: nowrap; box-shadow: var(--shadow-float); }
 .pill img { width: 1.4em; height: 1.4em; }
 .pill .sw { display: inline-flex; align-items: center; gap: .5em; color: var(--safe); font-weight: 600; }
@@ -143,7 +143,7 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 90; pointer-event
 .hero .card li:nth-child(2) { animation-delay: .7s; } .hero .card li:nth-child(3) { animation-delay: 1.4s; }
 @keyframes line { 0% { opacity: 0; transform: translateY(.5rem); } 8%, 86% { opacity: 1; transform: none; } 94%, 100% { opacity: 0; transform: none; } }
 @keyframes pulse { 50% { opacity: .35; transform: scale(.8); } }
-.hero .veil-ui { animation: float 7s ease-in-out infinite; }
+.hero .app-ui { animation: float 7s ease-in-out infinite; }
 @keyframes float { 50% { transform: translateY(-.5rem); } }
 
 /* ---------- proof strip ---------- */
@@ -178,7 +178,7 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 90; pointer-event
 .view { position: absolute; z-index: 3; right: 4%; top: 2.5%; padding: .3rem .8rem; border-radius: 999px; font-size: .72rem; font-weight: 600; display: grid; }
 .view span { grid-area: 1 / 1; transition: opacity .4s; }
 .view .they { opacity: 0; color: var(--safe); }
-.stage .veil-ui { position: absolute; z-index: 4; top: 11%; left: 50%; width: 88%; font-size: .62rem; transform: translateX(-50%); transition: opacity .5s var(--spring), transform .7s var(--spring); }
+.stage .app-ui { position: absolute; z-index: 4; top: 11%; left: 50%; width: 88%; font-size: .62rem; transform: translateX(-50%); transition: opacity .5s var(--spring), transform .7s var(--spring); }
 .stage .card, .caption, .chips { opacity: 0; transform: translateY(1rem) scale(.98); transition: opacity .5s var(--spring), transform .7s var(--spring); }
 .stage .bodies { display: grid; } .stage .bodies > * { grid-area: 1 / 1; transition: opacity .5s var(--spring); }
 .stage .personal { opacity: 0; }
@@ -191,7 +191,7 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 90; pointer-event
 .film[data-scene="0"] .step:nth-child(1), .film[data-scene="1"] .step:nth-child(2), .film[data-scene="2"] .step:nth-child(3), .film[data-scene="3"] .step:nth-child(4) { opacity: 1; transform: none; pointer-events: auto; }
 .film[data-scene="0"] .caption, .film[data-scene="1"] .caption { opacity: 1; transform: none; }
 .film[data-scene="1"] .stage .card, .film[data-scene="3"] .stage .card { opacity: 1; transform: none; }
-.film[data-scene="2"] .stage .veil-ui { opacity: 0; transform: translateX(-50%) scale(.97); }
+.film[data-scene="2"] .stage .app-ui { opacity: 0; transform: translateX(-50%) scale(.97); }
 .film[data-scene="2"] .ghost { opacity: 1; transform: none; }
 .film[data-scene="2"] .view .you { opacity: 0; } .film[data-scene="2"] .view .they { opacity: 1; }
 .film[data-scene="3"] .chips { opacity: 1; transform: none; }
@@ -205,7 +205,7 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 90; pointer-event
   .self { display: block; }
   .view { right: auto; left: 3%; top: 12%; }
   .chips { right: 24%; bottom: 17%; }
-  .stage .veil-ui { top: 9%; width: min(56%, 25rem); font-size: clamp(.6rem, 1.05vw, .82rem); }
+  .stage .app-ui { top: 9%; width: min(56%, 25rem); font-size: clamp(.6rem, 1.05vw, .82rem); }
   .ghost { top: 9%; left: 50%; width: min(56%, 25rem); height: 46%; margin-left: calc(min(56%, 25rem) / -2); }
   .caption { max-width: 64%; }
   .rail { display: flex; gap: .4rem; position: absolute; left: 0; bottom: -2.5rem; }
@@ -328,7 +328,7 @@ footer a:hover, footer a:focus-visible { color: var(--bone); } footer a:active {
       <p class="fine" data-reveal style="--i:4">Free to try for 10 minutes. No card needed. Windows 10 and 11.</p>
     </div>
 
-    <div class="veil-ui" aria-hidden="true" data-reveal style="--i:4">
+    <div class="app-ui" aria-hidden="true" data-reveal style="--i:4">
       <div class="pill glass" data-preset="smoke"><img src="img/icon.svg" alt=""><span>Hide</span><span class="sw"><i></i>Hidden from share</span><span class="rec">Listening</span></div>
       <div class="card glass" data-preset="smoke">
         <p class="q">“Why should we hire you for this role?”</p>
@@ -383,7 +383,7 @@ footer a:hover, footer a:focus-visible { color: var(--bone); } footer a:active {
       <div class="view glass" data-preset="smoke"><span class="you">Your screen</span><span class="they">What they see</span></div>
       <div class="self"><img src="img/self.jpg" alt="" loading="lazy"></div>
       <div class="ghost">TalkNod is here on your screen.<br>It isn't in the share.</div>
-      <div class="veil-ui">
+      <div class="app-ui">
         <div class="pill glass" data-preset="smoke"><img src="img/icon.svg" alt=""><span>Hide</span><span class="sw"><i></i>Hidden from share</span><span class="rec">Listening</span></div>
         <div class="card glass" data-preset="smoke">
           <div class="bodies">
@@ -523,10 +523,17 @@ footer a:hover, footer a:focus-visible { color: var(--bone); } footer a:active {
 </script>
 <script>
 // Download buttons get the newest installer with its version in the name (TalkNod-Setup-1.4.2.exe); the fixed link is the fallback.
-fetch('https://api.github.com/repos/NdireS/veil-releases/releases/latest').then((r) => r.json()).then((rel) => {
+const newest = fetch('https://api.github.com/repos/NdireS/veil-releases/releases/latest').then((r) => r.json()).then((rel) => {
   const exe = (rel.assets || []).find((a) => /^TalkNod-Setup-[\d.]+\.exe$/.test(a.name));
   if (exe) document.querySelectorAll('a[href$="/latest/download/TalkNod-Setup.exe"]').forEach((a) => { a.href = exe.browser_download_url; });
 }).catch(() => {});
+// A quick click waits up to 3 seconds for that name, so the file people get shows its version.
+document.querySelectorAll('a[href$="/latest/download/TalkNod-Setup.exe"]').forEach((a) => a.addEventListener('click', async (e) => {
+  if (!a.href.endsWith('/latest/download/TalkNod-Setup.exe')) return;
+  e.preventDefault();
+  await Promise.race([newest, new Promise((r) => setTimeout(r, 3000))]);
+  location.href = a.href;
+}));
 </script>
 </body>
 </html>
