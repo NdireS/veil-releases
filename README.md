@@ -10,7 +10,7 @@ This page holds only the installers and these instructions. The "Source code" fi
 
 1. Open the downloaded file and follow the steps. TalkNod installs for your Windows account with no admin prompt, and adds a **TalkNod** icon to your Desktop and Start menu.
 2. Windows may show **"Windows protected your PC"** because the installer isn't code-signed. Click **More info**, then **Run anyway**.
-3. Enter your email in TalkNod, then the 6-digit code it sends you. New accounts get 10 free minutes. After that, Premium is KES 1,000 for 30 days, paid from the button on the top pill.
+3. Enter your email in TalkNod, then the 6-digit code it sends you. New accounts get 10 free minutes. After that, Premium is $10 for 30 days (charged as KES 1,300), paid from the button on the top pill.
 
 An account works on one device at a time: signing in on a new one signs out the old one.
 
